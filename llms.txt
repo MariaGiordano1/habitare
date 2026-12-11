@@ -12,7 +12,7 @@
 ## Páginas principales
 
 - [Catálogo](https://habitaremuebles.com/catalogo): todos los productos por categoría
-- [Tendencias](https://habitaremuebles.com/tendencias): productos disponibles a pedido
+- [Tendencias](https://habitaremuebles.com/tendencias): productos en stock, entrega inmediata
 - [Contacto](https://habitaremuebles.com/contacto): solicitud de catálogo para mueblerías e interioristas
 
 ## Mesas
